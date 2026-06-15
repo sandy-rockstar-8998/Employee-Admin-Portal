@@ -28,11 +28,13 @@ Open http://localhost:8000
 ## Login credentials
 
 - Admins:
-  - alice@company.com / alice123
-  - ben@company.com / ben123
-  - clara@company.com / clara123
+  - santhosh@gmail.com / santhosh123
+  - thilaga@gmail.com / thilaga123
+  - jana@company.com / jana123
 - Employee:
-  - daniel@company.com / daniel@company.com
+  - sandhiya@gmail.com / sandhiya123
+  - ramesh@gmail.com / ramesh123
+  - raja@gmail.com / raja123
 
 ## Notes
 
